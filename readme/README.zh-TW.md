@@ -26,7 +26,7 @@
 
 在擴充功能頁面輸入`https://github.com/DSYZayn/gopeed-extension-huggingface.git`下載即可安裝  
 本插件已經在官方擴充功能市場上線
-<img width="1689" height="1011" alt="image" src="https://github.com/user-attachments/assets/a073ae0d-0498-481e-a1aa-dcfb3c36408a" />
+<img width="1536" height="1081" alt="image" src="https://github.com/user-attachments/assets/54cc2e4f-882e-484d-af19-6c1af75115a8" />
 
 ## 使用
 
